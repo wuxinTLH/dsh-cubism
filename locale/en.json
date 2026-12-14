@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Cubism studio bridge",
+    "description": "Connect DSH to a separately running local l2d_agent studio to export and open layered PSDs and read or set supported Live2D Cubism Editor parameters. Enable the Editor external API and approve access there. Windows desktop automation is off by default; an explicit trusted source checkout enables two fixed QA-fixture recipes, not general-purpose rigging."
+  }
+}

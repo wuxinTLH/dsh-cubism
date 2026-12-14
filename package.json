@@ -1,0 +1,18 @@
+{
+  "name": "dsh-cubism",
+  "version": "0.0.3-a",
+  "private": true,
+  "description": "DSH tools for the local l2d_agent studio and Live2D Cubism Editor bridge",
+  "repository": { "type": "git", "url": "git+https://github.com/wuxinTLH/dsh-cubism.git" },
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": { ".": "./src/index.mjs", "./package.json": "./package.json", "./locale/*.json": "./locale/*.json", "./icon": "./icon.svg" },
+  "files": ["src", "scripts/build-eye-rig.ps1", "scripts/build-face-rig.ps1", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.md"],
+  "engines": { "node": ">=24.9.0", "dsh": "^0.3.0-rc.1" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "scripts": { "test": "node --test test/*.test.mjs", "check:sdk": "node test/check-sdk.mjs" },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "0.3.0-rc.1",
+    "@deepseek-ai/schemastery": "~3.20.0"
+  }
+}

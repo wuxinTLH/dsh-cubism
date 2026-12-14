@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Cubism 工作室桥接",
+    "description": "将 DSH 接入独立运行的本地 l2d_agent 工作室，导出和打开分层 PSD，并读取或设置 Live2D Cubism Editor 支持的参数。需在编辑器中开启外部 API 并批准访问。Windows 桌面自动化默认关闭；显式配置可信源码目录后，只提供两项固定测试样件绑骨流程，不支持任意角色。"
+  }
+}
